@@ -15,3 +15,8 @@ target_link_libraries(
     Imath::Imath
     OpenEXR::OpenEXR
 )
+
+install(
+    TARGETS VoidExrReader
+    DESTINATION plugins
+)
